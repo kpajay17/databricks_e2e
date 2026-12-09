@@ -1,0 +1,11 @@
+customer_id,name,city,state,email,segment
+101,Ajay Sharma,Delhi,Delhi,ajay@gmail.com,Gold
+102,Rahul Kumar,Mumbai,MH,rahul@gmail.com,Silver
+103,Priya Singh,Bangalore,KA,priya@gmail.com,Bronze
+104,Amit Verma,Pune,MH,amit@gmail.com,Gold
+105,Neha Gupta,Delhi,Delhi,neha@gmail.com,Silver
+106,Vikas Jain,Jaipur,RJ,vikas@gmail.com,Bronze
+107,Sneha Patel,Ahmedabad,GJ,sneha@gmail.com,Gold
+108,Ankit Gupta,Lucknow,UP,ankit@gmail.com,Silver
+109,Ritu Sharma,Chandigarh,PB,ritu@gmail.com,Gold
+,Mohan Kumar,Hyderabad,TG,mohan@gmail.com,Bronze

@@ -1,0 +1,4 @@
+sale_id,customer_id,product_id,quantity,sale_date
+S011,101,P103,5,2026-11-01
+S005,105,P105,1,2026-11-03
+S012,102,P107,2,2026-11-04
